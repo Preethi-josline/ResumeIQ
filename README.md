@@ -2,6 +2,10 @@
 
 ResumeIQ is a Python-based resume analysis application that helps job seekers evaluate their resumes against specific job descriptions. It provides ATS-style scoring, skill matching, keyword analysis, personalized improvement suggestions, and downloadable PDF reports.
 
+# AI Resume Analyzer
+
+🚀 **Live Application:** [Open AI Resume Analyzer](https://preethi-josline-resumeiq-app-wi1qub.streamlit.app/)
+
 ## Features
 
 - **Resume Upload:** Upload resumes in PDF format.
